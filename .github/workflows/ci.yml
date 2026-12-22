@@ -37,9 +37,6 @@ jobs:
           if (-not (Test-Path "$output/Encryphix.exe" -PathType Leaf)) {
             throw "Expected Encryphix.exe was not produced for $env:BUILD_PLATFORM."
           }
-          if ($env:BUILD_PLATFORM -eq "ARM64") {
-            Copy-Item -LiteralPath Encryphix/bin/x64/Release/e_langs -Destination $output -Recurse -Force
-          }
           $source = Get-ChildItem -LiteralPath Encryphix/bin/x64/Release/e_langs -Filter *.ini -File
           if (-not (Test-Path "$output/e_langs/English.ini" -PathType Leaf)) {
             throw "The built EXE is missing its required e_langs/English.ini."
