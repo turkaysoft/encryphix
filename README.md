@@ -1,107 +1,56 @@
-# Encryphix - File & Folder Encryption Software
+<p align="center">
+  <img src="Encryphix/encryphix_images/encryphix_logo/EncryphixLogo.png" width="76" alt="">
+</p>
 
-[![GitHub downloads](https://img.shields.io/github/downloads/turkaysoft/encryphix/total?style=flat&color=1a893c&label=Downloads)](https://github.com/turkaysoft/encryphix/releases)
-[![GitHub stars](https://img.shields.io/github/stars/turkaysoft/encryphix?style=flat&color=0062cc&label=Stars)](https://github.com/turkaysoft/encryphix/stargazers)
-[![GitHub release](https://img.shields.io/github/v/release/turkaysoft/encryphix?style=flat&color=5a32a3&label=Latest%20Release)](https://github.com/turkaysoft/encryphix/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows-b31d28?style=flat&label=Platform)](https://github.com/turkaysoft/encryphix)
+<h1 align="center">Encryphix</h1>
 
-**Encryphix** is a high-security **File and Folder Encryption Software** developed by **Eray Türkay**. It provides professional-grade protection for your sensitive data using industry-standard **PBKDF2** and **AES-256** encryption algorithms. Designed for users who demand both security and simplicity, Encryphix ensures your private files remain truly private.
+<p align="center">
+  <strong>Portable file and folder encryption for Windows.</strong><br>
+  Built by Eray Türkay.
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/turkaysoft/encryphix/releases/latest"><img src="https://img.shields.io/badge/Download-Encryphix-5a32a3?style=for-the-badge&amp;logo=github" alt="Download the latest release of Encryphix"></a>
+  <a href="https://buymeacoffee.com/turkaysoft"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-0a6628?style=for-the-badge&amp;logo=buy-me-a-coffee&amp;logoColor=white" alt="Buy Me a Coffee"></a>
+</p>
 
-### Donate
-You can support this project by making a donation to help ensure its sustainability and the development of new features.
+<p align="center">
+  <a href="https://github.com/turkaysoft/encryphix/releases"><img src="https://img.shields.io/github/downloads/turkaysoft/encryphix/total?style=flat&amp;color=1a893c&amp;label=Downloads" alt="GitHub downloads"></a>
+  <a href="https://github.com/turkaysoft/encryphix/stargazers"><img src="https://img.shields.io/github/stars/turkaysoft/encryphix?style=flat&amp;color=0062cc&amp;label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/turkaysoft/encryphix/releases/latest"><img src="https://img.shields.io/github/v/release/turkaysoft/encryphix?style=flat&amp;color=5a32a3&amp;label=Latest%20Release" alt="GitHub release"></a>
+  <a href="https://github.com/turkaysoft/encryphix"><img src="https://img.shields.io/badge/platform-Windows-b31d28?style=flat&amp;label=Platform" alt="Platform"></a>
+</p>
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-0a6628?style=flat&logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/turkaysoft)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/35fe4998-1055-404b-a843-264ec1e53b07" width="900" alt="Encryphix's Windows interface for file and folder encryption">
+</p>
 
----
+## Explore Encryphix
 
-## Key Features
+| Area | What you can do |
+| --- | --- |
+| **Files and folders** | Encrypt individual files or entire folders with a password, then decrypt them when you need them. |
+| **Encrypted-file checks** | Encryphix checks the integrity of encrypted files during decryption. |
+| **Compression** | Turn on compression while encrypting to reduce storage use when the data is compressible. |
+| **Passwords** | Generate a password in the app. Copied passwords are cleared from the clipboard after a short delay if the clipboard has not changed. |
+| **Local workflow** | Encrypt and decrypt files on your PC without uploading them. |
 
-* **Privacy First:** Your data stays on your machine; no information is transferred to external servers.
-* **Pure Performance:** Developed exclusively in **C# and .NET Framework** with no external libraries or dependencies.
-* **Portable:** No installation required. Just download it, extract all files from the ZIP, select the appropriate architecture, and run it.
-* **Military-Grade Security:** Utilizes **AES-256** and **PBKDF2** for robust data encryption.
-* **HMAC-SHA256 Integrity Verification:** Encrypted files include an integrity verification system. Any unauthorized modification to the file content is instantly detected and reported as "CorruptedFileOrTampered", protecting your data from undetected tampering.
-* **Secure Compression:** Optionally compress your data while encrypting it to save storage space.
-* **Folder & File Support:** Encrypt individual files or entire directory structures with equal ease.
-* **Secure File Deletion:** Before permanent deletion, files are overwritten with cryptographically random data using multiple passes, making forensic recovery impossible and ensuring deleted data cannot be reconstructed.
-* **Path Traversal Protection:** A file name sanitization mechanism actively blocks path traversal attacks, preventing malicious actors from accessing files outside the intended directory structure.
-* **Cryptographically Secure Password Generator:** Uses `RandomNumberGenerator`, implements Rejection Sampling to eliminate modulo bias, and applies Fisher-Yates Shuffle for secure character randomization. Each generated password guarantees at least one uppercase letter, one lowercase letter, one digit, and one symbol, with a random length between 10-18 characters.
-* **Auto-Clipboard Clear:** Copied passwords are automatically removed from the clipboard after 30 seconds. If no new data is copied within this period, the clipboard is cleared — preventing accidental password leaks through paste operations.
-* **Separate Key Derivation:** The key derivation system generates independent 32-byte AES encryption keys and 32-byte HMAC integrity keys, providing stronger cryptographic separation between encryption and verification operations.
-* **Modern UI:** Clean, intuitive interface compatible with Windows 11 design language, featuring Light, Dark, and System themes.
-* **Multilingual:** It supports 15 different languages, primarily English. You can access the supported languages here: [Supported Languages](https://github.com/turkaysoft/encryphix/discussions/1)
-* **Built-in Update Mechanism:** It features a built-in smart update mechanism developed specifically by **Türkaysoft**.
+Available in **15 languages** with light, dark, and system themes.
 
----
+## Get started
 
-## Interface Preview
+| Step | What to do |
+| --- | --- |
+| **Download** | Get the ZIP from the [latest release](https://github.com/turkaysoft/encryphix/releases/latest). |
+| **Extract** | Unzip all files into one folder. No installer is needed. |
+| **Run** | Open `Encryphix_x64.exe` on x64 PCs or `Encryphix_arm64.exe` on ARM64 PCs. |
+| **Requirements** | Windows 10 22H2 (x64) or Windows 11 (x64 or ARM64), [.NET Framework 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481), and at least 50 MB of free RAM. |
 
-<img width="1010" height="633" alt="Encryphix UI" src="https://github.com/user-attachments/assets/35fe4998-1055-404b-a843-264ec1e53b07" />
+## Help and contribute
 
-
-## Password Generator
-
-<img width="586" height="557" alt="Encryphix Password Generator" src="https://github.com/user-attachments/assets/cc4b3386-4ee6-4054-8703-196eff6e3bf1" />
-
-
----
-
-## Getting Started
-
-1.  Navigate to the **[Releases](https://github.com/turkaysoft/encryphix/releases/latest)** page.
-2.  Download the latest ZIP file.
-3.  **Extract all files from the ZIP** (Important: Application requires all folder contents to run correctly).
-4.  Launch the executable corresponding to your architecture:
-    * `Encryphix_x64.exe`: For standard 64-bit Intel/AMD systems.
-    * `Encryphix_arm64.exe`: For ARM-based devices like Surface Pro.
-
----
-
-## Translation Support
-
-* **Translation Support:** Community-driven localization via the official [Translation Guide](https://github.com/turkaysoft/encryphix/discussions/1).
-
----
-
-## System Requirements
-
-| Feature | Minimum Requirements | Recommended Requirements |
-| :--- | :--- | :--- |
-| **OS** | Windows 10 22H2 x64 | Windows 11 25H2 x64 |
-| **CPU** | x64 or ARM64 | x64 or ARM64 |
-| **RAM** | 50 MB Free RAM | 75 MB Free RAM |
-| **.NET** | .NET Framework 4.8.1 | .NET Framework 4.8.1 |
-
----
-
-## Shortcut Keys
-
-| Shortcut | Action |
-|--|--|
-| `F1` | Light Theme |
-| `F2` | Dark Theme |
-| `F3` | System Theme |
-| `F4` | Starting With: Windowed |
-| `F5` | Starting With: Full Screen |
-| `F6` | Safety Warnings: On |
-| `F7` | Safety Warnings: Off |
-| `F11` | Check Updates |
-| `F12` | About |
-| `CTRL + P` | Password Generator |
-| `CTRL + Alt + D` | Donate Page |
-
----
-
-## Security
-
-* **Zero Data Export Policy:** Your privacy is our priority; no data leaves your machine.
-* **No Dependencies:** Developed entirely from scratch using its own source code, there are no risks from security vulnerabilities in third-party libraries.
-* **Open Source:** All source code for the program is open and can be reviewed by anyone.
-
----
-
-## License
-
-This software is offered free of charge as part of the **Türkaysoft solutions package** and is protected under the [**MIT License**](https://github.com/turkaysoft/encryphix?tab=MIT-1-ov-file).
+| Need | Where to go |
+| --- | --- |
+| **Project** | [Official website](https://turkaysoft.com) · [MIT license](LICENSE) |
+| **Help** | [Ask a question](https://github.com/turkaysoft/encryphix/discussions/categories/q-a) · [Report a bug](https://github.com/turkaysoft/encryphix/issues/new/choose) |
+| **Contribute** | [Contribution guide](CONTRIBUTING.md) · [Help translate](https://github.com/turkaysoft/encryphix/discussions/1) |
+| **Privacy and security** | [Privacy policy](https://turkaysoft.com/privacy-policy) · [Security reporting](SECURITY.md) |

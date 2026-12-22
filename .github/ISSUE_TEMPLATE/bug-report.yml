@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem in the latest stable Encryphix release.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. For troubleshooting questions, use [Discussions Q&A](https://github.com/turkaysoft/encryphix/discussions/categories/q-a).
+        Report security vulnerabilities [privately](https://github.com/turkaysoft/encryphix/security/advisories/new), not in this form.
+  - type: input
+    id: encryphix-version
+    attributes:
+      label: Encryphix version
+      placeholder: "v26.12"
+    validations:
+      required: true
+  - type: input
+    id: windows-build
+    attributes:
+      label: Windows version and build
+      description: Run winver to find your Windows version and OS build number.
+      placeholder: "Windows 11 25H2, build 26200.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Encryphix executable
+      options:
+        - Encryphix_x64.exe
+        - Encryphix_arm64.exe
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: Tell us which operation you ran and what happened. Use a non-sensitive sample to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what you expected to see and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Screenshots or diagnostics (optional)
+      description: |
+        Issues and their attachments are public. Review all attachments for passwords, private file contents, full paths, and other personal data before uploading.
+        Do not attach raw crash dumps or post security details here.

@@ -1,0 +1,12 @@
+# Visual Studio local state
+.vs/
+*.user
+
+# Build output (source translations live in the x64 Release tree)
+/Encryphix/obj/
+/Encryphix/bin/*
+!/Encryphix/bin/x64/
+/Encryphix/bin/x64/*
+!/Encryphix/bin/x64/Release/
+/Encryphix/bin/x64/Release/*
+!/Encryphix/bin/x64/Release/e_langs/
