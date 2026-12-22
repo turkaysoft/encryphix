@@ -153,6 +153,12 @@
   <ItemGroup>
     <Content Include="EncryphixLogo.ico" />
   </ItemGroup>
-  <ItemGroup />
+  <!-- The tracked x64 Release language files also ship with ARM64 builds. -->
+  <ItemGroup Condition="'$(PlatformTarget)' == 'ARM64'">
+    <Content Include="bin\x64\Release\e_langs\*.ini">
+      <TargetPath>e_langs\%(Filename)%(Extension)</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
