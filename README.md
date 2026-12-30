@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/35fe4998-1055-404b-a843-264ec1e53b07" width="900" alt="Encryphix's Windows interface for file and folder encryption">
+  <img width="1010" height="633" alt="Encryphix UI" src="https://github.com/user-attachments/assets/0e97ac0d-e655-4c7d-91e7-1324d46e052c" />
 </p>
 
 ## Explore Encryphix
